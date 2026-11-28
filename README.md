@@ -1,1 +1,1 @@
-# -hato-music-studio
+# hato-music-studio
